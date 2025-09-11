@@ -1,0 +1,26 @@
+{
+  "name": "playwright_bdd",
+  "version": "1.0.0",
+  "description": "This repository is for Playwright automation with Cucumber BDD.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AIArka1/Playwright_BDD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AIArka1/Playwright_BDD/issues"
+  },
+  "homepage": "https://github.com/AIArka1/Playwright_BDD#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1",
+    "playwright-bdd": "^8.4.1"
+  }
+}
